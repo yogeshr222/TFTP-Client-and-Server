@@ -1,0 +1,4 @@
+UDP (User Datagram Protocol) is a connectionless transport protocol that sends data in small units called datagrams
+without establishing a connection between sender and receiver.
+
+So unlike Transmission Control Protocol, UDP does not guarantee delivery, order, or reliability.
